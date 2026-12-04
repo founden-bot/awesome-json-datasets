@@ -88,6 +88,8 @@ A curated list of awesome JSON datasets that don't require authentication.
 
 > Protip: [GovTrack](https://www.govtrack.us/) provides a [powerful API](https://www.govtrack.us/developers/api) for viewing data on Congress, roll calls, and bills.
 
+* United States State Business Fees
+  * [US State LLC and C-Corp Filing and Annual Fees (All 50 States and DC)](https://raw.githubusercontent.com/founden-bot/us-state-llc-fees/main/state-fees.json)
 * Department of Justice
   * [Blog Entries](https://www.justice.gov/api/v1/blog_entries.json?amp%3Bpagesize=2)
   * [Press Releases](https://www.justice.gov/api/v1/press_releases.json?pagesize=2)
