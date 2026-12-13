@@ -208,6 +208,8 @@ A curated list of awesome JSON datasets that don't require authentication.
 > Pro Tip: you can append `.json` to any subreddit url.
 
 ## Travel
+* [Far Out 2027 Global Adventure Experiences (661 trips across 92 countries, CC BY 4.0)](https://farout.now/api/dataset)
+* [Far Out 2027 Multi-Day Expedition Routes: Costs, Permits & Best Months (170 routes, CC BY 4.0)](https://farout.now/api/dataset?scope=routes)
 * [Monthly Airline Delays by Airport, 2003-2016](https://think.cs.vt.edu/corgis/datasets/json/airlines/airlines.json)
 * FAA Airport Status
   * [SFO](http://services.faa.gov/airport/status/SFO?format=application/json)
